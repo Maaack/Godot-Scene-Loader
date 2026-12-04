@@ -2,6 +2,11 @@
 
 These are instructions for using the `SceneLoader` autoload to load resources asynchronously. This is especially useful for large scenes, but can be used throughout a project. The plugin comes with an example loading screen as well.
 
+## Selecting a Loading Scene
+The game scene by default is `loading_screen.tscn`. The path to the loading screen scene is set in the **Project Settings**. Open the **Project > Project Settings > General** tab, navigate to *Maaacks Scene Loader* settings, and edit the `Loading Scene Path` to the desired scene.
+
+Alternatively, the path to the loading screen scene can be set directly in the `scene_loader.tscn` scene.
+
 ## Foreground Loading
 
 By default, calling `SceneLoader.load_scene(path_to_scene)` will unload the current scene and replace it with a loading screen, until the next scene is fully loaded. At that point, the loading screen will be removed and replaced with the next scene.
